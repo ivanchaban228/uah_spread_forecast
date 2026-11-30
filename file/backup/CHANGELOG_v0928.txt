@@ -1,0 +1,1 @@
+v0.9.28: CPI filtering now reads NBU txt/txten and explicit comparison-base labels. Offline tests pass; live NBU response not verified.
