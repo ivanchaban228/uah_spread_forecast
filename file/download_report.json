@@ -1,0 +1,47 @@
+{
+  "start": "2022-01-01",
+  "end": "2026-10-30",
+  "results": {
+    "Офіційний USD/UAH — НБУ": {
+      "status": "downloaded",
+      "rows": 1764,
+      "file": "usd_nbu.csv",
+      "first": "2022-01-01",
+      "last": "2026-10-30"
+    },
+    "Готівковий USD/UAH — ПриватБанк": {
+      "status": "downloaded",
+      "rows": 1562,
+      "file": "cash_usd_privat.csv",
+      "first": "2022-01-01",
+      "last": "2026-10-30"
+    },
+    "EUR/USD — ЄЦБ": {
+      "status": "downloaded",
+      "rows": 1236,
+      "file": "eur_usd.csv",
+      "first": "2022-01-03",
+      "last": "2026-10-30"
+    },
+    "Валютні інтервенції — НБУ": {
+      "status": "error",
+      "message": "'interventions_csv_url'"
+    },
+    "Облікова ставка — НБУ": {
+      "status": "downloaded",
+      "rows": 38,
+      "file": "key_rate_nbu.csv",
+      "first": "2022-01-21",
+      "last": "2026-10-30"
+    },
+    "Міжнародні резерви — НБУ": {
+      "status": "error",
+      "message": "'reserves_csv_url'"
+    },
+    "ІСЦ — Держстат": {
+      "status": "error",
+      "message": "'cpi_csv_url'"
+    }
+  },
+  "database": "C:\\Users\\Ivan\\OneDrive\\Desktop\\UAH_Spread_Downloader_FIXED\\uah_data.sqlite"
+}

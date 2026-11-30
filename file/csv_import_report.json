@@ -1,0 +1,64 @@
+{
+  "status": "success",
+  "indicators": [
+    {
+      "indicator": "Офіційний USD/UAH — НБУ",
+      "file": "usd_nbu.csv",
+      "rows": 1764,
+      "first_date": "2022-01-01",
+      "last_date": "2026-10-30"
+    },
+    {
+      "indicator": "Готівковий USD/UAH — ПриватБанк",
+      "file": "cash_usd_privat.csv",
+      "rows": 1234,
+      "first_date": "2022-01-01",
+      "last_date": "2025-11-01"
+    },
+    {
+      "indicator": "EUR/USD — ЄЦБ",
+      "file": "eur_usd.csv",
+      "rows": 1236,
+      "first_date": "2022-01-03",
+      "last_date": "2026-10-30"
+    },
+    {
+      "indicator": "Облікова ставка — НБУ",
+      "file": "key_rate_nbu.csv",
+      "rows": 38,
+      "first_date": "2022-01-21",
+      "last_date": "2026-10-30"
+    },
+    {
+      "indicator": "Міжбанківський USD/UAH — Мінфін",
+      "file": "interbank_usd_uah.csv",
+      "rows": 1153,
+      "first_date": "2022-01-04",
+      "last_date": "2026-10-30"
+    },
+    {
+      "indicator": "Валютні інтервенції — НБУ",
+      "file": "interventions_nbu.csv",
+      "rows": 57,
+      "first_date": "2022-01-01",
+      "last_date": "2026-09-01"
+    },
+    {
+      "indicator": "Міжнародні резерви — НБУ",
+      "file": "reserves_nbu.csv",
+      "rows": 58,
+      "first_date": "2022-01-01",
+      "last_date": "2026-10-01"
+    },
+    {
+      "indicator": "ІСЦ — Держстат",
+      "file": "cpi_sssu.csv",
+      "rows": 57,
+      "first_date": "2022-01-01",
+      "last_date": "2026-09-01"
+    }
+  ],
+  "spread_rows": 1234,
+  "spread_file": "C:\\Users\\Ivan\\OneDrive\\Desktop\\UAH_Spread_Downloader_FIXED\\data\\spread_usd_uah.csv",
+  "database": "C:\\Users\\Ivan\\OneDrive\\Desktop\\UAH_Spread_Downloader_FIXED\\uah_data.sqlite"
+}
