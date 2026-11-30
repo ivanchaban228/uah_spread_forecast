@@ -1,0 +1,1 @@
+D:\����\���� ����� (2)\uah_spread_forecast\.venv\Scripts\python.exe: No module named pytest
