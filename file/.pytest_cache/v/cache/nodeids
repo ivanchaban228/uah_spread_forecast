@@ -1,0 +1,4 @@
+[
+  "test_auto_publications.py::test_estimated_rules",
+  "test_auto_publications.py::test_sqlite_update_is_idempotent_and_preserves_existing"
+]
